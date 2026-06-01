@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weez &amp; Yaakov Power Washing | Affordable. Reliable. Professional.</title>
+  <meta name="description" content="Weez &amp; Yaakov Power Washing — affordable, reliable, and professional power washing services for driveways, sidewalks, patios, decks, garbage cans, cars, and more. Student-owned business. Call or text for a free estimate!">
+  <meta name="keywords" content="power washing, pressure washing, driveway cleaning, sidewalk cleaning, patio cleaning, deck cleaning, student business, Chicago">
+  <meta property="og:title" content="Weez &amp; Yaakov Power Washing">
+  <meta property="og:description" content="Affordable. Reliable. Professional. Student-owned power washing services. Call or text for a free estimate!">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    /* ===== RESET & TOKENS ===== */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy:       #0F1D36;
+      --navy-light: #1B2A4A;
+      --navy-mid:   #263D5E;
+      --blue:       #2A9DF4;
+      --blue-light: #5BB8F7;
+      --cyan:       #00D4FF;
+      --white:      #FFFFFF;
+      --off-white:  #F0F4F8;
+      --gray:       #94A3B8;
+      --gray-dark:  #64748B;
+      --gold:       #F59E0B;
+      --radius:     14px;
+      --radius-sm:  8px;
+      --shadow:     0 4px 24px rgba(0,0,0,0.12);
+      --shadow-lg:  0 8px 48px rgba(0,0,0,0.18);
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--off-white);
+      color: var(--navy);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ===== NAV ===== */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(15, 29, 54, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(42, 157, 244, 0.15);
+      transition: var(--transition);
+    }
+
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--white);
+    }
+
+    .nav-brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+    }
+
+    .nav-brand span {
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-brand .ampersand {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--gray);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--cyan);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover { color: var(--white); }
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-cta {
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      color: var(--white) !important;
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-weight: 600 !important;
+      font-size: 0.85rem !important;
+      text-decoration: none;
+      transition: var(--transition);
+      box-shadow: 0 2px 12px rgba(42, 157, 244, 0.3);
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 20px rgba(42, 157, 244, 0.5);
+    }
+
+    .nav-cta::after { display: none !important; }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2.5px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 50%, var(--navy-mid) 100%);
+      overflow: hidden;
+      padding: 100px 24px 60px;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(0, 212, 255, 0.08) 0%, transparent 70%);
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      left: -15%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(42, 157, 244, 0.06) 0%, transparent 70%);
+      animation: float 10s ease-in-out infinite reverse;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-30px) scale(1.05); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1100px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-text {
+      animation: slideUp 0.8s ease-out;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .student-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      color: var(--gold);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .student-badge::before {
+      content: '🎓';
+      font-size: 0.85rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+
+    .hero h1 .highlight {
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero .tagline {
+      font-size: 1.2rem;
+      color: var(--gray);
+      font-weight: 500;
+      margin-bottom: 32px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 30px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(42, 157, 244, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(42, 157, 244, 0.5);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,0.2);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+      transform: translateY(-2px);
+    }
+
+    .hero-image {
+      position: relative;
+      animation: slideUp 1s ease-out 0.2s both;
+    }
+
+    .hero-image img {
+      width: 100%;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-image::before {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      border-radius: calc(var(--radius) + 3px);
+      background: linear-gradient(135deg, var(--blue), var(--cyan), var(--blue));
+      z-index: -1;
+      opacity: 0.5;
+    }
+
+    /* ===== SECTION COMMON ===== */
+    section {
+      padding: 80px 24px;
+    }
+
+    .section-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .section-header p {
+      color: var(--gray-dark);
+      font-size: 1.05rem;
+      margin-top: 12px;
+      max-width: 550px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ===== SERVICES ===== */
+    #services {
+      background: var(--off-white);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      border: 1px solid rgba(0,0,0,0.04);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--blue), var(--cyan));
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-card:hover::before {
+      opacity: 1;
+    }
+
+    .service-icon {
+      font-size: 2.4rem;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .service-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    /* ===== AVAILABILITY ===== */
+    #availability {
+      background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+      color: var(--white);
+    }
+
+    #availability .section-header h2 {
+      color: var(--white);
+    }
+
+    #availability .section-header p {
+      color: var(--gray);
+    }
+
+    .avail-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .avail-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius);
+      padding: 28px;
+      text-align: center;
+      backdrop-filter: blur(8px);
+      transition: var(--transition);
+    }
+
+    .avail-card:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: var(--cyan);
+      transform: translateY(-4px);
+    }
+
+    .avail-card .day {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+
+    .avail-card .time {
+      font-size: 0.95rem;
+      color: var(--gray);
+    }
+
+    /* ===== CONTACT / CTA ===== */
+    #contact {
+      background: var(--off-white);
+    }
+
+    .contact-wrapper {
+      background: var(--white);
+      border-radius: 20px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .contact-info {
+      background: linear-gradient(160deg, var(--navy), var(--navy-light));
+      padding: 48px 40px;
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .contact-info h2 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .contact-info .subtitle {
+      color: var(--cyan);
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 32px;
+    }
+
+    .contact-person {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .contact-person:first-of-type {
+      border-top: none;
+    }
+
+    .contact-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--white);
+      flex-shrink: 0;
+    }
+
+    .contact-details h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .contact-details a {
+      color: var(--gray);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .contact-details a:hover {
+      color: var(--cyan);
+    }
+
+    .contact-action {
+      padding: 48px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .contact-action .cta-icon {
+      font-size: 3rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .contact-action h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--navy);
+    }
+
+    .contact-action p {
+      color: var(--gray-dark);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      max-width: 280px;
+    }
+
+    .contact-action .btn {
+      width: 100%;
+      justify-content: center;
+      max-width: 260px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--navy);
+      color: var(--gray);
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-brand {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--white);
+    }
+
+    .footer-social a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.06);
+      color: var(--gray);
+      text-decoration: none;
+      transition: var(--transition);
+      margin: 0 4px;
+    }
+
+    .footer-social a:hover {
+      background: var(--blue);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .footer-copy {
+      font-size: 0.8rem;
+    }
+
+    /* ===== SCROLL ANIMATIONS ===== */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: rgba(15, 29, 54, 0.98);
+        backdrop-filter: blur(16px);
+        padding: 20px 24px;
+        gap: 16px;
+        border-bottom: 1px solid rgba(42, 157, 244, 0.15);
+      }
+      .hamburger { display: flex; }
+
+      .hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+      }
+      .hero-buttons { justify-content: center; }
+      .hero-image { order: -1; max-width: 400px; margin: 0 auto; }
+
+      .contact-wrapper { grid-template-columns: 1fr; }
+      .contact-info { padding: 36px 28px; }
+      .contact-action { padding: 36px 28px; }
+
+      section { padding: 60px 20px; }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 2rem; }
+      .hero-buttons { flex-direction: column; align-items: center; }
+      .btn { width: 100%; justify-content: center; max-width: 280px; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+      .service-card { padding: 24px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">
+        <img src="logo.png" alt="Weez &amp; Yaakov Logo">
+        <span>Weez <span class="ampersand">&amp;</span> Yaakov</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#availability">Availability</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Free Estimate</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="student-badge">Student-Owned Business</div>
+        <h1>
+          <span class="highlight">Power Washing</span><br>
+          Services You<br>Can Trust
+        </h1>
+        <p class="tagline">Affordable. Reliable. Professional.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            📞 Get a Free Estimate
+          </a>
+          <a href="#services" class="btn btn-outline">
+            Our Services ↓
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="hero.png" alt="Before and after power washing a driveway" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services">
+    <div class="section-inner">
+      <div class="section-header fade-in">
+        <span class="section-label">What We Clean</span>
+        <h2>Our Services</h2>
+        <p>We'll make it look brand new — no matter the surface.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <span class="service-icon">🚗</span>
+          <h3>Driveways</h3>
+        </div>
+        <div class="service-card fade-in">
+          <span class="service-icon">🚶</span>
+          <h3>Sidewalks</h3>
+        </div>
+        <div class="service-card fade-in">
+          <span class="service-icon">☀️</span>
+          <h3>Patios</h3>
+        </div>
+        <div class="service-card fade-in">
+          <span class="service-icon">🗑️</span>
+          <h3>Garbage Cans</h3>
+        </div>
+        <div class="service-card fade-in">
+          <span class="service-icon">🪵</span>
+          <h3>Decks</h3>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AVAILABILITY ===== -->
+  <section id="availability">
+    <div class="section-inner">
+      <div class="section-header fade-in">
+        <span class="section-label" style="color: var(--cyan);">When We're Available</span>
+        <h2>Availability</h2>
+        <p>Starting June 1st — reach out anytime to book!</p>
+      </div>
+      <div class="avail-cards">
+        <div class="avail-card fade-in">
+          <div class="day">Sundays</div>
+          <div class="time">All Day</div>
+        </div>
+        <div class="avail-card fade-in">
+          <div class="day">Monday – Thursday</div>
+          <div class="time">5:00 PM – 8:00 PM</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-header fade-in">
+        <span class="section-label">Get In Touch</span>
+        <h2>Text or Call for a Free Estimate</h2>
+        <p>We'll get back to you as soon as possible!</p>
+      </div>
+      <div class="contact-wrapper fade-in">
+        <div class="contact-info">
+          <h2>Let's Talk</h2>
+          <p class="subtitle">Call or text — we're happy to help.</p>
+
+          <div class="contact-person">
+            <div class="contact-avatar">YK</div>
+            <div class="contact-details">
+              <h3>Yaakov Karesh</h3>
+              <a href="tel:+17733604247">📱 (773) 360-4247</a>
+            </div>
+          </div>
+
+          <div class="contact-person">
+            <div class="contact-avatar">MW</div>
+            <div class="contact-details">
+              <h3>Moshe Wiesenberg</h3>
+              <a href="tel:+18728033437">📱 (872) 803-3437</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-action">
+          <span class="cta-icon">💧</span>
+          <h3>Ready to Get Started?</h3>
+          <p>Tap below to call or text us right now for your free, no-obligation estimate.</p>
+          <a href="tel:+17733604247" class="btn btn-primary" id="cta-call">
+            📞 Call Now
+          </a>
+          <a href="sms:+17733604247" class="btn btn-outline" id="cta-text" style="margin-top: 10px; border-color: var(--navy); color: var(--navy);">
+            💬 Send a Text
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">Weez &amp; Yaakov Power Washing</div>
+      <div class="footer-social">
+        <!-- Replace # with your actual Facebook page URL -->
+        <a href="#" id="facebook-link" aria-label="Facebook" title="Follow us on Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </a>
+      </div>
+      <p class="footer-copy">© 2025 Weez &amp; Yaakov Power Washing · Student-Owned Business</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    // Close menu on link click
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // Stagger service cards
+    const cards = document.querySelectorAll('.service-card.fade-in');
+    cards.forEach((card, i) => {
+      card.style.transitionDelay = `${i * 0.08}s`;
+    });
+  </script>
+
+</body>
+</html>
