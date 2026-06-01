@@ -381,6 +381,12 @@
       gap: 20px;
     }
 
+    .service-link {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
     .service-card {
       background: var(--white);
       border-radius: var(--radius);
@@ -424,6 +430,22 @@
       font-size: 1rem;
       font-weight: 700;
       color: var(--navy);
+    }
+
+    .service-card .view-work {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--blue);
+      margin-top: 8px;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: var(--transition);
+    }
+
+    .service-card:hover .view-work {
+      opacity: 1;
+      transform: translateY(0);
     }
 
     /* ===== AVAILABILITY ===== */
@@ -751,27 +773,41 @@
         <p>We'll make it look brand new — no matter the surface.</p>
       </div>
       <div class="services-grid">
-        <div class="service-card fade-in">
-          <span class="service-icon">🚗</span>
-          <h3>Driveways</h3>
-        </div>
-        <div class="service-card fade-in">
-          <span class="service-icon">🚶</span>
-          <h3>Sidewalks</h3>
-        </div>
-        <div class="service-card fade-in">
-          <span class="service-icon">☀️</span>
-          <h3>Patios</h3>
-        </div>
-        <div class="service-card fade-in">
-          <span class="service-icon">🗑️</span>
-          <h3>Garbage Cans</h3>
-        </div>
-        <div class="service-card fade-in">
-          <span class="service-icon">🪵</span>
-          <h3>Decks</h3>
-        </div>
-
+        <a href="services/driveways.html" class="service-link fade-in">
+          <div class="service-card">
+            <span class="service-icon">🚗</span>
+            <h3>Driveways</h3>
+            <span class="view-work">View our work →</span>
+          </div>
+        </a>
+        <a href="services/sidewalks.html" class="service-link fade-in">
+          <div class="service-card">
+            <span class="service-icon">🚶</span>
+            <h3>Sidewalks</h3>
+            <span class="view-work">View our work →</span>
+          </div>
+        </a>
+        <a href="services/patios.html" class="service-link fade-in">
+          <div class="service-card">
+            <span class="service-icon">☀️</span>
+            <h3>Patios</h3>
+            <span class="view-work">View our work →</span>
+          </div>
+        </a>
+        <a href="services/garbage-cans.html" class="service-link fade-in">
+          <div class="service-card">
+            <span class="service-icon">🗑️</span>
+            <h3>Garbage Cans</h3>
+            <span class="view-work">View our work →</span>
+          </div>
+        </a>
+        <a href="services/decks.html" class="service-link fade-in">
+          <div class="service-card">
+            <span class="service-icon">🪵</span>
+            <h3>Decks</h3>
+            <span class="view-work">View our work →</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
@@ -832,10 +868,10 @@
           <h3>Ready to Get Started?</h3>
           <p>Tap below to call or text us right now for your free, no-obligation estimate.</p>
           <a href="tel:+17733604247" class="btn btn-primary" id="cta-call">
-            📞 Call Now
+            📞 Call Yaakov
           </a>
           <a href="sms:+17733604247" class="btn btn-outline" id="cta-text" style="margin-top: 10px; border-color: var(--navy); color: var(--navy);">
-            💬 Send a Text
+            💬 Text Yaakov
           </a>
         </div>
       </div>
@@ -884,7 +920,7 @@
     document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
     // Stagger service cards
-    const cards = document.querySelectorAll('.service-card.fade-in');
+    const cards = document.querySelectorAll('.service-link.fade-in');
     cards.forEach((card, i) => {
       card.style.transitionDelay = `${i * 0.08}s`;
     });

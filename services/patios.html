@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patio Power Washing | Weez &amp; Yaakov Power Washing</title>
+  <meta name="description" content="Reclaim your outdoor living space. We remove algae, moss, and weather stains from stone, brick, and concrete patios.">
+  <link rel="icon" href="../logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="service-page.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <img src="../logo.png" alt="Weez &amp; Yaakov Logo">
+        <span>Weez <span class="amp">&amp;</span> Yaakov</span>
+      </a>
+      <a href="../index.html#services" class="back-link">← All Services</a>
+    </div>
+  </nav>
+
+  <section class="service-hero">
+    <div class="service-hero-inner">
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a> / <a href="../index.html#services">Services</a> / Patio Power Washing
+      </div>
+      <h1><span class="highlight">Patio</span> Power Washing</h1>
+      <p>Reclaim your outdoor living space. We remove algae, moss, and weather stains from stone, brick, and concrete patios.</p>
+    </div>
+  </section>
+
+  <div class="service-showcase fade-in">
+    <img src="images/patios.png" alt="Before and after patio power washing">
+  </div>
+
+  <section class="gallery-section">
+    <div class="gallery-inner">
+      <div class="gallery-header fade-in">
+        <span class="label">Our Work</span>
+        <h2>Our Patio Projects</h2>
+        <p>Check back soon — we'll be posting before &amp; after photos of every patio job we complete!</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-placeholder fade-in">
+          <span class="icon">📸</span>
+          <h3>Photos Coming Soon</h3>
+          <p>We're just getting started! As we complete jobs, we'll add before &amp; after photos right here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-cta">
+    <div class="service-cta-inner">
+      <h2>Need Your Patio Cleaned?</h2>
+      <p>Text or call us for a free, no-obligation estimate.</p>
+      <div class="cta-buttons">
+        <a href="tel:+17733604247" class="btn btn-primary">📞 Call Yaakov</a>
+        <a href="sms:+17733604247" class="btn btn-outline">💬 Text Yaakov</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 <a href="../index.html">Weez &amp; Yaakov Power Washing</a> · Student-Owned Business</p>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
